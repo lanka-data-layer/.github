@@ -1,4 +1,4 @@
-<p align="center"><img src="https://raw.githubusercontent.com/lanka-data-layer/.github/main/brand/logo-512.png" width="120" alt="Lanka Data Layer"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/lanka-data-layer/.github/main/brand/logo-512.png?v=2" width="120" alt="Lanka Data Layer"></p>
 
 <h3 align="center">Lanka Data Layer · open data for Sri Lanka</h3>
 
