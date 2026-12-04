@@ -1,0 +1,28 @@
+name: Correction
+description: Something on the site or in the archive is wrong (a date, a name, a ministry, extracted text, a broken link).
+title: "Correction: "
+labels: ["correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Please point us to the exact place, and to the official source if you have it.
+        The authoritative version of any gazette is the one published by the Department of Government Printing at documents.gov.lk.
+  - type: input
+    id: where
+    attributes:
+      label: Where is it?
+      description: A link to the page, or a gazette number such as 2412/08.
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong, and what should it say?
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Official source (optional)
+      description: A link or gazette number that shows the correct information.

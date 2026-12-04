@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Terms, privacy and takedown policy
+    url: https://lanka-data-layer.prabhavalabs.com/terms
+    about: Read what we can and cannot remove, and how requests are handled, before you write.
+  - name: Credits and sources
+    url: https://lanka-data-layer.prabhavalabs.com/credits
+    about: Where every dataset and document comes from, and its licence.
