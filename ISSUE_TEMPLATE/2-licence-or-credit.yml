@@ -1,0 +1,45 @@
+name: Licence or credit
+description: For publishers and rights holders. A wrong licence or credit, or a request to remove your dataset. Not for personal data.
+title: "Licence: "
+labels: ["licence"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Privacy, erasure and objection requests are private: email privacy-lanka-data-layer@prabhavalabs.com. Do not use this form for personal data.**
+        How we handle personal data, and how to use your rights: https://lanka-data-layer.prabhavalabs.com/privacy
+
+        **This form is public.** Anyone can read what you post, so do not write an address, a phone number, an ID number or any detail you want kept private.
+        Use it if you publish or hold rights in a dataset we show, and its licence or credit is wrong, or you want us to stop redistributing it. Read what we can and cannot remove at https://lanka-data-layer.prabhavalabs.com/terms#takedown.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What are you asking for?
+      options:
+        - Correct a licence
+        - Correct a credit or attribution
+        - Remove a dataset I hold rights in
+        - Something else about licensing
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Which dataset or page?
+      description: A dataset id (for example dcs-census-2024-population) or a link.
+    validations:
+      required: true
+  - type: input
+    id: standing
+    attributes:
+      label: Your standing
+      description: The organisation you publish for or hold rights on behalf of. No personal details.
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: Your request
+      description: What is wrong, and what it should say, or what you want us to do. A link to the licence helps.
+    validations:
+      required: true
