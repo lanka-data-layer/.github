@@ -6,6 +6,9 @@ body:
   - type: markdown
     attributes:
       value: |
+        **Privacy, erasure and objection requests are private: email privacy-lanka-data-layer@prabhavalabs.com. Do not use this form for personal data.**
+
+        This form is for mistakes of fact, and it is public: anyone can read what you post.
         Thank you. Please point us to the exact place, and to the official source if you have it.
         The authoritative version of any gazette is the one published by the Department of Government Printing at documents.gov.lk.
   - type: input
