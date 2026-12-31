@@ -1,6 +1,9 @@
 blank_issues_enabled: false
 contact_links:
-  - name: Terms, privacy and takedown policy
+  - name: Privacy request (private, by email)
+    url: https://lanka-data-layer.prabhavalabs.com/privacy#rights
+    about: Access, correction, erasure or objection about personal data. Email privacy-lanka-data-layer@prabhavalabs.com; never post it here. We answer within one month.
+  - name: Terms, licensing and takedown policy
     url: https://lanka-data-layer.prabhavalabs.com/terms
     about: Read what we can and cannot remove, and how requests are handled, before you write.
   - name: Credits and sources
